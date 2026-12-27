@@ -1,0 +1,1 @@
+const{readdirSync:r,readFileSync:d,writeFileSync:w,mkdirSync:m}=require('fs');m('/output',{recursive:true});for(n of r('/input'))w('/output/'+n.slice(0,-3)+'.out',(''+d('/input/'+n)).replace(/[^\n]*/g,l=>[...l].reverse().join``))
